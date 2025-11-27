@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProxyLoader/ProxyLoader.vcxproj" Id="33fa4e4f-1941-45ab-86ec-6d8c26da92eb" />
+</Solution>
